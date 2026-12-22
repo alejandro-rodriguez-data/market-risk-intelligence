@@ -1,8 +1,8 @@
 # 📈 U.S. Equity Risk & Anomaly Engine
 
-[![Pipeline Status](https://github.com)](https://github.com)
-![Cloud](https://shields.io)
-![Transform](https://shields.io)
+[![Pipeline Status](https://github.com/actions/workflows/daily_market_pipeline.yml/badge.svg)](https://github.com/actions)
+![Warehouse](https://shields.io/BigQuery-Partitioned_%26_Clustered-4285F4)
+![Transformation](https://shields.io/dbt_Core-SQL_Window_Functions-FF694B)
 
 Automated quantitative risk pipeline monitoring major U.S. benchmarks and mega-cap stocks. Generates daily institutional risk metrics and statistical outlier alerts after market close.
 
