@@ -53,8 +53,8 @@ def generate_excel_report():
     os.makedirs(OUTPUT_DIR, exist_ok=True)
 
     with pd.ExcelWriter(OUTPUT_FILE, engine="openpyxl") as writer:
-        df_anomalies.to_excel(writer, sheet_name="Today_Anomalies", index=False)
         df_snapshot.to_excel(writer, sheet_name="Full_Market_Snapshot", index=False)
+        df_anomalies.to_excel(writer, sheet_name="Today_Anomalies", index=False)
 
     print(f"Reporte Excel generado con éxito en: {OUTPUT_FILE} ({len(df_anomalies)} anomalías detectadas).")
 
