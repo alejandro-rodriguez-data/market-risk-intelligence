@@ -1,0 +1,11 @@
+market_risk_profile:
+  target: prod
+  outputs:
+    prod:
+      type: bigquery
+      method: service-account
+      project: market-risk-intelligence-pro
+      dataset: analytics_marts
+      threads: 4
+      keyfile: ../credentials/gcp_key.json
+      location: US

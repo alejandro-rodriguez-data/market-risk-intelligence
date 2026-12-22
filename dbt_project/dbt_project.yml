@@ -1,0 +1,17 @@
+name: 'market_risk_intelligence'
+version: '1.0.0'
+config-version: 2
+
+profile: 'market_risk_profile'
+
+model-paths: ["models"]
+clean-targets: ["target", "dbt_packages"]
+
+models:
+  market_risk_intelligence:
+    staging:
+      +materialized: view
+      +schema: analytics_staging
+    marts:
+      +materialized: table
+      +schema: analytics_marts
