@@ -45,7 +45,7 @@ jobs:
 
       - name: Commit & Push Updated Excel Report
         run: |
-          git config --local user.email "github-actions[bot]@https://github.com"
+          git config --local user.email "41898282+github-actions[bot]@https://github.com"
           git config --local user.name "github-actions[bot]"
           git add reports/daily_market_risk_report.xlsx
           git diff --staged --quiet || git commit -m "chore: update daily market risk Excel report"
