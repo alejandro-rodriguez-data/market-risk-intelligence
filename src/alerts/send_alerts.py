@@ -3,7 +3,7 @@ import pandas as pd
 from google.cloud import bigquery
 
 PROJECT_ID = "market-risk-intelligence-pro"
-TABLE_ID = f"{PROJECT_ID}.analytics_marts.fct_market_risk_metrics"
+TABLE_ID = f"{PROJECT_ID}.analytics_marts_analytics_marts.fct_market_risk_metrics"
 OUTPUT_DIR = "reports"
 OUTPUT_FILE = os.path.join(OUTPUT_DIR, "daily_market_risk_report.xlsx")
 
