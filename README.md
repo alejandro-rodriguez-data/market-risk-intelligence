@@ -1,12 +1,12 @@
 # 📈 U.S. Equity Risk & Anomaly Engine
 
-[![Pipeline Status](https://github.com/actions/workflows/daily_market_pipeline.yml/badge.svg)](https://github.com/actions)
-![Warehouse](https://shields.io/BigQuery-Partitioned_%26_Clustered-4285F4)
-![Transformation](https://shields.io/dbt_Core-SQL_Window_Functions-FF694B)
+[![Pipeline](https://shields.io/GitHub_Actions-Automated_Daily--2088FF?logo=githubactions&logoColor=white)](https://github.com/actions)
+![Warehouse](https://shields.io/BigQuery-Partitioned_%26_Clustered--4285F4?logo=googlebigquery&logoColor=white)
+![Transformation](https://shields.io/dbt_Core-SQL_Window_Functions--FF694B?logo=dbt&logoColor=white)
 
 Automated quantitative risk pipeline monitoring major U.S. benchmarks and mega-cap stocks. Generates daily institutional risk metrics and statistical outlier alerts after market close.
 
-> 📂 **[Latest Automated Risk Workbook](./reports/)** — Updated every trading day via GitHub Actions.
+> 📊 **[View Live Looker Studio Dashboard](https://datastudio.google.com/reporting/3f06ac7a-ad83-42c3-b226-40f966489811)** | 📂 **[Latest Automated Risk Workbook](./reports/)**
 
 ---
 
