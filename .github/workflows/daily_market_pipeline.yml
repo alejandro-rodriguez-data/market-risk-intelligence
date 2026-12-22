@@ -6,6 +6,9 @@ on:
     - cron: '30 21 * * 1-5'
   workflow_dispatch: # Permite ejecutarlo manualmente con un clic desde GitHub
 
+permissions:
+  contents: write
+
 jobs:
   run-elt-and-alerts:
     runs-on: ubuntu-latest
@@ -37,7 +40,13 @@ jobs:
           cd dbt_project
           dbt build --profiles-dir .
 
-      - name: Dispatch Market Risk & Anomaly Alerts
-        env:
-          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+      - name: Generate Daily Excel Risk Report
         run: python src/alerts/send_alerts.py
+
+      - name: Commit & Push Updated Excel Report
+        run: |
+          git config --local user.email "github-actions[bot]@https://github.com"
+          git config --local user.name "github-actions[bot]"
+          git add reports/daily_market_risk_report.xlsx
+          git diff --staged --quiet || git commit -m "chore: update daily market risk Excel report"
+          git push
